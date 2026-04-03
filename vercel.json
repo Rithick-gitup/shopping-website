@@ -1,5 +1,14 @@
 {
   "version": 2,
+  "functions": {
+    "server.js": {
+      "includeFiles": [
+        "*.html",
+        "*.css",
+        "*.js"
+      ]
+    }
+  },
   "builds": [
     {
       "src": "server.js",
