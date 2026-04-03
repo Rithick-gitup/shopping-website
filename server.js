@@ -183,6 +183,62 @@ app.get("/", (req, res) => {
   );
 });
 
+app.get("/styles.css", (req, res) => {
+  sendExistingFile(
+    res,
+    path.join(ROOT_DIR, "public", "styles.css"),
+    path.join(ROOT_DIR, "styles.css")
+  );
+});
+
+app.get("/api.js", (req, res) => {
+  sendExistingFile(
+    res,
+    path.join(ROOT_DIR, "public", "api.js"),
+    path.join(ROOT_DIR, "api.js")
+  );
+});
+
+app.get("/auth-ui.js", (req, res) => {
+  sendExistingFile(
+    res,
+    path.join(ROOT_DIR, "public", "auth-ui.js"),
+    path.join(ROOT_DIR, "auth-ui.js")
+  );
+});
+
+app.get("/cart-ui.js", (req, res) => {
+  sendExistingFile(
+    res,
+    path.join(ROOT_DIR, "public", "cart-ui.js"),
+    path.join(ROOT_DIR, "cart-ui.js")
+  );
+});
+
+app.get("/home.js", (req, res) => {
+  sendExistingFile(
+    res,
+    path.join(ROOT_DIR, "public", "home.js"),
+    path.join(ROOT_DIR, "home.js")
+  );
+});
+
+app.get("/checkout.js", (req, res) => {
+  sendExistingFile(
+    res,
+    path.join(ROOT_DIR, "public", "checkout.js"),
+    path.join(ROOT_DIR, "checkout.js")
+  );
+});
+
+app.get("/wishlist.js", (req, res) => {
+  sendExistingFile(
+    res,
+    path.join(ROOT_DIR, "public", "wishlist.js"),
+    path.join(ROOT_DIR, "wishlist.js")
+  );
+});
+
 app.get("/checkout", (req, res) => {
   sendExistingFile(
     res,
